@@ -1,0 +1,30 @@
+{
+  "name": "twitch-chat-listener",
+  "version": "1.0.0",
+  "description": "Node.js application to read Twitch chat messages via IRC",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "twitch",
+    "chat",
+    "irc",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "tmi.js": "^1.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "@types/tmi.js": "^1.8.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
